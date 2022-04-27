@@ -1,4 +1,4 @@
-Github# 
+### Github
 
 1. Code
 * * Version control - Git
@@ -13,11 +13,11 @@ Github#
 
 4. Community Forums - Discussions 
 
-Demo# 
+### Demo
 
-Recommendation# 
-* One tool for Planning - We already use Trello so lets keep using it. Demo Trello features
-* Code - Github and Git (with or without Azure Devops)
+### Recommendation
+* One tool for Planning - We already use Trello so let's keep using it. Demo Trello features
+* Code - Github and Git (with or without Azure DevOps)
 * Documentation - Code documentation - Github + Sharepoint
 
 
